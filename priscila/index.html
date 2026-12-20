@@ -52,6 +52,10 @@ h1{margin:0;font-size:20px;letter-spacing:-.3px;color:var(--azd);font-weight:750
 .btn{display:block;text-align:center;padding:10px;border-radius:9px;font-size:14px;font-weight:650;
   text-decoration:none;border:1.5px solid #f0c9c6;background:#fdeceb;color:#b3261e;margin:10px 0 0}
 .obs{font-size:13.5px;color:#434d57;margin-top:9px}
+.alt{margin-top:10px;padding:9px 12px;font-size:13px;color:#3d4a55;background:var(--azc);border-radius:9px}
+.bsel .alt{background:var(--vdc)}
+.alt a{color:var(--azd);font-weight:650}
+.bsel .alt a{color:var(--vd)}
 .sets{padding:8px 0 4px}
 .row{display:flex;align-items:center;gap:8px;margin-bottom:8px}
 .row span{flex:0 0 54px;font-size:12.5px;color:var(--mut);font-weight:650}
@@ -98,15 +102,19 @@ var A = [
    {n:"Agachamento Goblet com pausa", d:"3 × 8-12", v:"https://www.youtube.com/watch?v=f-Vf2yRRqOg",
     o:"Segure o halter junto ao peito e pare 2 segundos na posição mais baixa, sem relaxar. Depois suba. Leve o halter até perto da máquina do supino para não atravessar a academia entre um exercício e outro."},
    {n:"Supino Sentado Máquina", d:"3 × 10-12", v:"https://www.youtube.com/watch?v=C7VtGYFL78Y",
-    o:"Ajuste a altura do banco para a pegada ficar na linha do meio do peito."}]},
+    o:"Ajuste a altura do banco para a pegada ficar na linha do meio do peito.",
+    alt:["Se não houver a máquina: Supino Reto com Halteres","https://www.youtube.com/watch?v=SWVO95XzxKg"]}]},
  {t:"Supersérie 2", r:"Descanso 90s após a dupla", ex:[
    {n:"Leg Press 45º", d:"3 × 10-12", v:"https://www.youtube.com/watch?v=kyESFAj3W0E",
-    o:"Desça até o joelho formar 90 graus. Não deixe o quadril descolar do banco no fim da descida."},
+    o:"Desça até o joelho formar 90 graus. Não deixe o quadril descolar do banco no fim da descida.",
+    alt:["Se não houver leg press: Agachamento com Halteres nos Ombros","https://www.youtube.com/watch?v=elWd5_S7b5k"]},
    {n:"Remada Máquina Pegada Neutra", d:"3 × 10-12", v:"https://www.youtube.com/watch?v=C0-C0X7G8eQ",
-    o:"Puxe levando o cotovelo para trás, não a mão. Tronco firme do começo ao fim."}]},
+    o:"Puxe levando o cotovelo para trás, não a mão. Tronco firme do começo ao fim.",
+    alt:["Se não houver a máquina: Remada Unilateral com Halter","https://www.youtube.com/watch?v=HcyPuf31RmE"]}]},
  {t:"Supersérie 3", r:"Descanso 60s após a dupla", ex:[
    {n:"Cadeira Extensora", d:"3 × 12-15", v:"https://www.youtube.com/watch?v=1f1DjMr68hY",
-    o:"Estenda até o joelho ficar reto e segure 1 segundo em cima. A volta devagar é o que mais importa."},
+    o:"Estenda até o joelho ficar reto e segure 1 segundo em cima. A volta devagar é o que mais importa.",
+    alt:["Se não houver a máquina: Agachamento Espanhol, com elástico preso atrás dos joelhos","https://www.youtube.com/watch?v=qrBEigyHW4k"]},
    {n:"Prancha Ventral", d:"3 × 30 segundos", v:"https://www.youtube.com/watch?v=wX0lzNFbP7k", sem:true}]}
 ];
 
@@ -115,17 +123,22 @@ var B = [
    {n:"Agachamento Goblet com pausa", d:"3 × 8-12", v:"https://www.youtube.com/watch?v=f-Vf2yRRqOg",
     o:"Segure o halter junto ao peito e pare 2 segundos na posição mais baixa, sem relaxar. Depois suba. Leve o halter até perto da puxada."},
    {n:"Puxada Frente Unilateral Neutra", d:"3 × 10-12 cada lado", v:"https://www.youtube.com/watch?v=veijNmRkLeI",
-    o:"Um braço de cada vez. Mantenha o tronco parado — quem puxa é a escápula."}]},
+    o:"Um braço de cada vez. Mantenha o tronco parado — quem puxa é a escápula.",
+    alt:["Se não houver puxada: Remada Unilateral com Halter","https://www.youtube.com/watch?v=HcyPuf31RmE"]}]},
  {t:"Supersérie 2", r:"Descanso 90s após a dupla", ex:[
    {n:"Elevação Pélvica na Máquina", d:"3 × 10-12", v:"https://www.youtube.com/watch?v=v8hbzB4YROY",
-    o:"Suba apertando o glúteo e segure 1 segundo em cima. O movimento termina na contração do glúteo, não no arqueamento da lombar."},
+    o:"Suba apertando o glúteo e segure 1 segundo em cima. O movimento termina na contração do glúteo, não no arqueamento da lombar.",
+    alt:["Se não houver a máquina: Hip Thrust apoiada no banco","https://www.youtube.com/watch?v=2bC4tvJN5iU"]},
    {n:"Crucifixo Inverso na Máquina", d:"3 × 12-15", v:"https://www.youtube.com/watch?v=B_piYGlAKb4",
-    o:"Carga leve. Abra os braços puxando pelas escápulas, sem subir os ombros."}]},
+    o:"Carga leve. Abra os braços puxando pelas escápulas, sem subir os ombros.",
+    alt:["Se não houver a máquina: Crucifixo Invertido com Halteres","https://www.youtube.com/watch?v=1LFzVUExi9w"]}]},
  {t:"Supersérie 3", r:"Descanso 60s após a dupla", ex:[
    {n:"Cadeira Extensora", d:"3 × 12-15", v:"https://www.youtube.com/watch?v=1f1DjMr68hY",
-    o:"Estenda até o joelho ficar reto e segure 1 segundo em cima. A volta devagar é o que mais importa."},
+    o:"Estenda até o joelho ficar reto e segure 1 segundo em cima. A volta devagar é o que mais importa.",
+    alt:["Se não houver a máquina: Agachamento Espanhol, com elástico preso atrás dos joelhos","https://www.youtube.com/watch?v=qrBEigyHW4k"]},
    {n:"Mesa Flexora", d:"3 × 12-15", v:"https://www.youtube.com/watch?v=OMKhQ2O11fc",
-    o:"Quadril colado no apoio. Volte devagar, sem deixar o peso bater."}]}
+    o:"Quadril colado no apoio. Volte devagar, sem deixar o peso bater.",
+    alt:["Se não houver a máquina: Flexão de Joelhos no Solo (slide)","https://www.youtube.com/watch?v=vbrSFN-UWYU"]}]}
 ];
 
 var cur="A";
@@ -159,6 +172,14 @@ function montar(){
 
       if(ex.o){ var ob=document.createElement("div"); ob.className="obs"; ob.textContent=ex.o; box.appendChild(ob); }
 
+      if(ex.alt){
+        var al=document.createElement("div"); al.className="alt";
+        al.appendChild(document.createTextNode(ex.alt[0]+" — "));
+        var la=document.createElement("a");
+        la.href=ex.alt[1]; la.target="_blank"; la.rel="noopener"; la.textContent="ver vídeo";
+        al.appendChild(la);
+        box.appendChild(al);
+      }
       var sets=document.createElement("div"); sets.className="sets";
       for(var s=1;s<=3;s++){
         (function(s){
